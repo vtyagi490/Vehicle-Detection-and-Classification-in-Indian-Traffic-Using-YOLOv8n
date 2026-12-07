@@ -1,0 +1,8 @@
+
+path: /content/drive/MyDrive/AAI-521_project/data
+train: train
+val: valid
+test: test
+
+nc: 12
+names: ['Motorized2wheleer', 'ambasador_taxi', 'autorickshaw', 'bicycle', 'bus', 'car', 'minitruck', 'motarvan', 'rickshaw', 'toto', 'truck', 'van']
